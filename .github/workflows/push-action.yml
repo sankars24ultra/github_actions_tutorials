@@ -1,0 +1,10 @@
+name: push-action
+on: push
+jobs:
+  on-push: 
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout repository
+        uses: actions/checkout@v2
+      - name: print message
+        run: echo "Push event triggered"
