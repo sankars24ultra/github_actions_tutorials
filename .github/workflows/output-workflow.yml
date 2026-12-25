@@ -1,8 +1,0 @@
-name: Output Info
-on: workflow_dispatch
-jobs:
-  output-info:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Output Info
-        run: echo "${{ toJSON(github) }}"
