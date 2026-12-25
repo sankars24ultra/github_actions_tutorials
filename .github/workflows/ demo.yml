@@ -65,7 +65,7 @@ jobs:
         run: ls
 
       - name: List Output files from Variable
-        run: echo "File Names: ${{ needs.build.outputs.script-files }}"
+        run: echo "${{ needs.build.outputs.script-files }}"
 
       - name: Deploy
         run: echo "Deploying website..."
