@@ -24,7 +24,7 @@ jobs:
   build:
     needs: test
     outputs:
-      script-files: ${{ github.get_files.outputs.script-file }}
+      script-files: ${{ steps.get_files.outputs.script-file }}
     runs-on: ubuntu-latest
     steps:
       - name: Get Code
